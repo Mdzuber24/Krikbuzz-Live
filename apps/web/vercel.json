@@ -1,0 +1,19 @@
+{
+  "rewrites": [
+    {
+      "source": "/((?!sw\\.js$|manifest\\.json$|icon\\.svg$|assets/).*)",
+      "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/sw.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache, no-store, must-revalidate"
+        }
+      ]
+    }
+  ]
+}

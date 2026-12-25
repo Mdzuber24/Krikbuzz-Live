@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Krikbuzz Live">
+  <rect width="128" height="128" rx="28" fill="#020617"/>
+  <rect x="8" y="8" width="112" height="112" rx="22" fill="#064e3b" stroke="#10b981" stroke-width="4"/>
+  <text x="64" y="79" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" fill="#ecfdf5">KB</text>
+</svg>
